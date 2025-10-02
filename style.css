@@ -1,0 +1,30 @@
+body {
+  background: #222;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+#gameContainer {
+  display: inline-block;
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+#pongCanvas {
+  background: #000;
+  display: block;
+  margin: 0 auto;
+  border: 3px solid #fff;
+  border-radius: 8px;
+}
+
+#scoreBoard {
+  margin-top: 20px;
+  font-size: 2em;
+  letter-spacing: 8px;
+  font-weight: bold;
+}
